@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" role="img" aria-label="MONGOLZ decorative badge">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f8e9ef"/></linearGradient></defs>
+  <path d="M50 4 L94 28 L88 78 L50 112 L12 78 L6 28 Z" fill="url(#g)" stroke="#bd7443" stroke-width="2.5"/>
+  <path d="M22 24 L42 34 L50 20 L58 34 L78 24 L73 60 L50 82 L27 60 Z" fill="none" stroke="#bd7443" stroke-width="5" stroke-linejoin="round"/><path d="M38 52 L46 57 L54 57 L62 52" fill="none" stroke="#bd7443" stroke-width="4"/>
+  <text x="50" y="101" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="800" letter-spacing=".5" fill="#40333b">MONGOLZ</text>
+</svg>
